@@ -254,7 +254,6 @@ classDiagram
     }
 
     class OrderStatus {
-        <<enumeration>>
         Pending
         Processing
         Shipped
